@@ -1,0 +1,63 @@
+# ── PDFs (potentially copyrighted) ──
+data/*.pdf
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Virtual environments ──
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Jupyter / IPython ──
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Jupyter outputs (optional — comment out to keep outputs) ──
+# To strip outputs before committing: jupyter nbconvert --ClearOutputPreprocessor.enabled=True --to notebook RAG.ipynb
+
+# ── Model cache (large HuggingFace downloads) ──
+.cache/
+~/.cache/huggingface/
+
+# ── FAISS index files ──
+*.index
+*.faiss
+
+# ── macOS ──
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Environment variables ──
+.env
+*.env
+
+# ── Logs ──
+*.log
+logs/
